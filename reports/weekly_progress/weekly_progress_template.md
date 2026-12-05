@@ -1,8 +1,4 @@
-# GeoPulse Weekly Progress — [Week of YYYY-MM-DD]
-
-- **Reporting period:** [start date] to [end date]
-- **Prepared by:** [Name / team]
-- **Project status:** [On track / At risk / Blocked / Not assessed]
+# GeoPulse Weekly Progress 
 
 ## Summary
 
